@@ -81,7 +81,11 @@ class GradCAM:
         def forward_hook(_module: nn.Module, _inp: tuple, output: Tensor) -> None:
             self._activations = output.detach()
 
-        def backward_hook(_module: nn.Module, _grad_in: tuple, grad_out: tuple) -> None:
+        def backward_hook(
+            _module: nn.Module,
+            _grad_in: tuple[Tensor, ...] | Tensor,
+            grad_out: tuple[Tensor, ...] | Tensor,
+        ) -> None:
             self._gradients = grad_out[0].detach()
 
         self._handles.append(self.target_layer.register_forward_hook(forward_hook))
