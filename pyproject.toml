@@ -7,7 +7,7 @@ name = "Secondsight"
 dynamic = ["version"]
 description = "Reproducible PyTorch person re-identification and image retrieval on Market-1501."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Vardh Jain", email = "vardhjain20@gmail.com" }]
@@ -28,7 +28,6 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -110,7 +109,7 @@ include = [
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 src = ["src", "scripts", "tests", "app"]
 extend-exclude = ["notebooks", "*.ipynb", "space"]
 
@@ -155,7 +154,7 @@ strict = true
 addopts = "-ra"
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 ignore_missing_imports = true
 warn_unused_ignores = false
 warn_redundant_casts = true

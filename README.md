@@ -22,7 +22,7 @@ release results, not a multi-seed or cross-dataset evaluation.
 **[🧠 Model card](docs/MODEL_CARD.md)**
 
 [![CI](https://github.com/vardhjain/Secondsight/actions/workflows/ci.yml/badge.svg)](https://github.com/vardhjain/Secondsight/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue.svg)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.3%2B-ee4c2c.svg)](https://pytorch.org/)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-261230.svg)](https://github.com/astral-sh/ruff)
@@ -125,7 +125,7 @@ and [training history](https://github.com/vardhjain/Secondsight/releases/downloa
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
 | Installable Python package     | One install gives four commands that work from any folder, with the default settings shipped inside the package.     |
 | 300+ automated tests           | The math of every loss and metric is checked against hand-computed values and a published reference implementation.  |
-| Continuous integration         | Every change is linted, type-checked, tested on Python 3.10 to 3.14, built, and smoke-tested inside Docker.           |
+| Continuous integration         | Every change is linted, type-checked, tested on Python 3.11 to 3.14, built, and smoke-tested inside Docker.           |
 | Honest evaluation              | Periodic checks use only held-out training identities; the test set is evaluated once after training.            |
 | Typed configuration + strict audit | Explicit validation catches invalid values; an opt-in [strict checker](docs/REPRODUCIBILITY.md) rejects typos before training. |
 | Explainability                 | Grad-CAM heatmaps and ranked-result galleries show what the model looks at and where it succeeds or fails.           |
@@ -236,7 +236,7 @@ in the original MATLAB devkit.
 
 ## Installation
 
-Secondsight supports Python 3.10 through 3.14. The core install is deliberately small and brings only
+Secondsight supports Python 3.11 through 3.14. The core install is deliberately small and brings only
 PyTorch, torchvision, NumPy, Pillow, PyYAML, and tqdm. Everything else lives in optional extras that
 you add when you need them.
 

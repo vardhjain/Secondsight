@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+- Drop support for Python 3.10, which reached end of life in October 2026.
+  Python 3.11 or later is now required. The last releases of `pillow` and
+  `filelock` that support 3.10 have known vulnerabilities.
+
 ### Optional deployment and experiments
 - Prepare eligible Hugging Face ZeroGPU hosting instead of assuming new
   Gradio Spaces can be created on free CPU Basic. Provision released weights

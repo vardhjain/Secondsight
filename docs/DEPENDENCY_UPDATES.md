@@ -11,7 +11,7 @@ current machine.
 On October 26, 2026, Dependabot's weekly uv run failed while trying to upgrade
 `torch` to `2.14.1+cpu` and `torchvision` to `0.29.1+cpu`. The resolver
 reported an unsupported Python 3.15 / Windows lockfile split involving the
-`cuda` extra. The project currently tests Python 3.10–3.14; the existing
+`cuda` extra. The project currently tests Python 3.11–3.14; the existing
 committed lockfile still passes CI. This is an *upgrade resolution* issue, not
 evidence that current installations are broken.
 
@@ -52,7 +52,7 @@ compatible upstream releases or an applicable security advisory).
    CUDA installation and inference. A successful CPU test is **not** evidence of
    a working GPU runtime.
 6. Open a PR including `uv.lock` and any manifest changes. Let CI test Python
-   3.10–3.14, lint, typing, the package build, and Docker. Merge only after
+   3.11–3.14, lint, typing, the package build, and Docker. Merge only after
    all required checks pass and the CPU/CUDA wheel matrix is understood.
 
 ## Routine weekly updates

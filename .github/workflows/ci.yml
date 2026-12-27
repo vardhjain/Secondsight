@@ -4,7 +4,7 @@ name: CI
 #
 # Runs on every push and pull request targeting ``main``. The ``lint`` job runs the
 # pre-commit hooks (ruff lint and format plus file hygiene), which keeps hook
-# versions in one place. The ``test`` job runs pytest on Python 3.10 through 3.14,
+# versions in one place. The ``test`` job runs pytest on Python 3.11 through 3.14,
 # with coverage on the 3.11 leg. The ``typecheck`` job runs mypy and is blocking.
 # The ``build`` job builds the sdist and wheel, installs the wheel into a clean
 # environment and runs every console entry point. The ``docker`` job builds the
@@ -56,7 +56,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
