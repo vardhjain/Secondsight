@@ -6,7 +6,7 @@ follows.
 
 ## Development setup
 
-The project supports **Python 3.10 through 3.14** and uses [`uv`](https://github.com/astral-sh/uv)
+The project supports **Python 3.11 through 3.14** and uses [`uv`](https://github.com/astral-sh/uv)
 for environment and dependency management.
 
 ```bash
