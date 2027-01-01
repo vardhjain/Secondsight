@@ -1,54 +1,54 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
@@ -82,7 +82,7 @@ version = "4.15.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "idna" },
-    { name = "typing-extensions", marker = "python_full_version < '3.15' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a9/d2/f4d173e22df740bc37b1db102b386ba719b66e95b0f0d751f556b387e6d2/anyio-4.15.1.tar.gz", hash = "sha256:9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94", size = 276966, upload-time = "2026-09-05T10:42:39.44Z" }
 wheels = [
@@ -501,7 +501,7 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/58/01/1253e6698a07380cd31a736d248a3f2a50a7c88779a1813da27503cadc2a/contourpy-1.3.3.tar.gz", hash = "sha256:083e12155b210502d0bca491432bb04d56dc3432f95a979b429f2848c3dbe880", size = 13466174, upload-time = "2025-07-26T12:03:12.549Z" }
 wheels = [
@@ -586,46 +586,46 @@ resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/83/5a/a55177dd22553a277388e8a1b3220e92de91bacb28356cdc73caa240121d/contourpy-1.4.0.tar.gz", hash = "sha256:20156f5a1ac4f8ce02656e39a61e82164a3d359796dc8026f75b062783d500e1", size = 13323726, upload-time = "2026-09-11T19:05:05.808Z" }
 wheels = [
@@ -816,7 +816,7 @@ wheels = [
 
 [package.optional-dependencies]
 toml = [
-    { name = "tomli", marker = "python_full_version <= '3.11' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "tomli", marker = "python_full_version <= '3.11'" },
 ]
 
 [[package]]
@@ -824,7 +824,7 @@ name = "cuda-bindings"
 version = "13.4.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-pathfinder", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "cuda-pathfinder", marker = "(python_full_version < '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f1/3a/06569edfd5db020c1ff7c0361268a3eaa60ead0c0ccca460fef69d68022f/cuda_bindings-13.4.3-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:df8b3767facca8acde216460df684dfc3826d519096c13adfd3030a55870dc79", size = 6494098, upload-time = "2026-09-23T02:21:50.472Z" },
@@ -867,43 +867,43 @@ wheels = [
 
 [package.optional-dependencies]
 cublas = [
-    { name = "nvidia-cublas", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-cuda-nvrtc", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cublas", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cuda-nvrtc", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cudart = [
-    { name = "nvidia-cuda-runtime", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cuda-runtime", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cufft = [
-    { name = "nvidia-cufft", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cufft", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cufile = [
-    { name = "nvidia-cufile", marker = "(platform_machine != 'aarch64' and platform_machine != 'x86_64' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'aarch64' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (platform_machine == 'x86_64' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform != 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cufile", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cupti = [
-    { name = "nvidia-cuda-cupti", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cuda-cupti", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 curand = [
-    { name = "nvidia-curand", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-curand", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cusolver = [
-    { name = "nvidia-cublas", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-cusolver", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-cusparse", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cublas", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cusolver", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cusparse", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 cusparse = [
-    { name = "nvidia-cusparse", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cusparse", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 nvjitlink = [
-    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvjitlink", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 nvrtc = [
-    { name = "nvidia-cuda-nvrtc", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cuda-nvrtc", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 nvtx = [
-    { name = "nvidia-nvtx", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'AMD64' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'linux' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvtx", marker = "(platform_machine == 'aarch64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 
 [[package]]
@@ -1029,7 +1029,7 @@ version = "6.34.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
-    { name = "audioop-lts", marker = "python_full_version >= '3.13' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "audioop-lts", marker = "python_full_version >= '3.13'" },
     { name = "brotli" },
     { name = "fastapi" },
     { name = "gradio-client" },
@@ -1040,8 +1040,8 @@ dependencies = [
     { name = "jinja2" },
     { name = "markupsafe" },
     { name = "meteorjson" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "packaging" },
     { name = "pandas" },
     { name = "pillow" },
@@ -1170,7 +1170,7 @@ dependencies = [
     { name = "click" },
     { name = "filelock" },
     { name = "fsspec" },
-    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'" },
     { name = "httpx" },
     { name = "packaging" },
     { name = "pyyaml" },
@@ -1235,31 +1235,33 @@ wheels = [
 
 [[package]]
 name = "kagglehub"
-version = "1.0.2"
+version = "1.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "certifi" },
     { name = "kagglesdk" },
     { name = "packaging" },
     { name = "pyyaml" },
     { name = "requests" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b5/b9/e1bdafdcdb98e8e5354b30959ed48f4a08ca2c2dc72c968c5b38c4baa1b5/kagglehub-1.0.2.tar.gz", hash = "sha256:08abae0c1e249904003ce6f23c189166e3032220478426a552c77c2edb08b93a", size = 117457, upload-time = "2026-06-09T17:14:05.313Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/d5/d6f1fde12a1a57f2a2d90735adffda2ab82e9705638c7dbbe19c3a9ac838/kagglehub-1.0.4.tar.gz", hash = "sha256:6443e7cb4282804fdb10b83b4aeca1c8c0ca445b21a62c382a7eb90e0db24e6b", size = 124402, upload-time = "2026-12-21T22:31:56.998Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/61/1a/6b1293d0b091905e367f86771a7122e5f7f2729ab9f0f36a1617f7ad6c05/kagglehub-1.0.2-py3-none-any.whl", hash = "sha256:ffad2d79cfda9b06848e98cb0a4a48e286285cfba4aeadadc0b8dbd9bcadd372", size = 70645, upload-time = "2026-06-09T17:14:04.04Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/e3/8d662c5ee645114483a17d6fce13f8b5821ffd6190665c62f808fb834de6/kagglehub-1.0.4-py3-none-any.whl", hash = "sha256:8eb80bfc6d06a15c0346441e7cd066483b615f4f4f1fc15dfd87683c26018069", size = 73330, upload-time = "2026-12-21T22:31:55.766Z" },
 ]
 
 [[package]]
 name = "kagglesdk"
-version = "0.1.37"
+version = "0.1.40"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "certifi" },
     { name = "protobuf" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/44/8b/363ad553d5d8f23b10be03ae469cc0f3dd746862bc1213c4d6fac64a4a4b/kagglesdk-0.1.37.tar.gz", hash = "sha256:bc362761754966919f63cb7a702bc34118f9e8fcce038ee00fb30d5d11afbe08", size = 210001, upload-time = "2026-08-06T22:24:04.514Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/cd/1ba3c20f820ce4e097888d9cabbbead4dd370e2b2a8b167355af5b74ab01/kagglesdk-0.1.40.tar.gz", hash = "sha256:673930d115f4606a020ea5637c3b2582f4d4adb9e91c0590511ff3bb248e88c0", size = 253692, upload-time = "2026-12-16T00:48:11.89Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/8e/70c358fcf8f6c41f9e74bc0d6203cb623eab6d4b062758c716d51f621167/kagglesdk-0.1.37-py3-none-any.whl", hash = "sha256:766e7d1e59379941b373957e7d80f612942e63ab4a638d99ae4ee3e9e92f050e", size = 262519, upload-time = "2026-08-06T22:24:03.344Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/30/7d4a9376a59dd7a48deb615dceaaaaf93477c01da10c6d8298c37ad56da0/kagglesdk-0.1.40-py3-none-any.whl", hash = "sha256:0c5d1cbca7372eead1147ec3dd2727801cec1e59bfb8c9967e2500b1272a3f6a", size = 305940, upload-time = "2026-12-16T00:48:10.787Z" },
 ]
 
 [[package]]
@@ -1602,13 +1604,13 @@ name = "matplotlib"
 version = "3.11.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "contourpy", version = "1.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "contourpy", version = "1.4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "contourpy", version = "1.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "contourpy", version = "1.4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "cycler" },
     { name = "fonttools" },
     { name = "kiwisolver" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "packaging" },
     { name = "pillow" },
     { name = "pyparsing" },
@@ -1757,7 +1759,7 @@ version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ast-serialize" },
-    { name = "librt", marker = "platform_python_implementation != 'PyPy' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "librt", marker = "platform_python_implementation != 'PyPy'" },
     { name = "mypy-extensions" },
     { name = "pathspec" },
     { name = "typing-extensions" },
@@ -1858,40 +1860,40 @@ resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
@@ -2009,40 +2011,40 @@ resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
@@ -2121,7 +2123,7 @@ name = "nvidia-cublas"
 version = "13.1.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-cuda-nvrtc", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "nvidia-cuda-nvrtc", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/a7/a1/0bd24ee8c8d03adac032fd2909426a00c88f8c57961b1277ded97f91119f/nvidia_cublas-13.1.1.3-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:b7a210458267ac818974c53038fbec2e969d5c99f305ab15c72522fa9f001dd5", size = 542848918, upload-time = "2026-04-08T18:46:22.985Z" },
@@ -2164,7 +2166,7 @@ name = "nvidia-cudnn-cu13"
 version = "9.24.0.43"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-cublas", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "nvidia-cublas", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ca/30/7c257e3d5cb4fecb147b93895c66e29c93f8e76d74b45bb418ff0587c4ec/nvidia_cudnn_cu13-9.24.0.43-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:a6812a554a1ff0413e9c52b84c26c050380649ab9615f9c16bded368ce9f421f", size = 650976863, upload-time = "2026-07-02T16:23:39.248Z" },
@@ -2177,7 +2179,7 @@ name = "nvidia-cufft"
 version = "12.0.0.61"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-nvjitlink", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "nvidia-nvjitlink", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/8b/ae/f417a75c0259e85c1d2f83ca4e960289a5f814ed0cea74d18c353d3e989d/nvidia_cufft-12.0.0.61-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:2708c852ef8cd89d1d2068bdbece0aa188813a0c934db3779b9b1faa8442e5f5", size = 214053554, upload-time = "2025-09-04T08:31:38.196Z" },
@@ -2209,9 +2211,9 @@ name = "nvidia-cusolver"
 version = "12.0.4.66"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-cublas", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "nvidia-cusparse", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "nvidia-nvjitlink", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "nvidia-cublas", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-cusparse", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "nvidia-nvjitlink", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/c8/c3/b30c9e935fc01e3da443ec0116ed1b2a009bb867f5324d3f2d7e533e776b/nvidia_cusolver-12.0.4.66-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:02c2457eaa9e39de20f880f4bd8820e6a1cfb9f9a34f820eb12a155aa5bc92d2", size = 223467760, upload-time = "2025-09-04T08:33:04.222Z" },
@@ -2224,7 +2226,7 @@ name = "nvidia-cusparse"
 version = "12.6.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nvidia-nvjitlink", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "nvidia-nvjitlink", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f8/94/5c26f33738ae35276672f12615a64bd008ed5be6d1ebcb23579285d960a9/nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:80bcc4662f23f1054ee334a15c72b8940402975e0eab63178fc7e670aa59472c", size = 162155568, upload-time = "2025-09-04T08:33:42.864Z" },
@@ -2286,8 +2288,8 @@ name = "opencv-python-headless"
 version = "5.1.0.95"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6b/51/33b8c7255f3bdd920d6238aa478faf1e2136d5a51f17d826c13902ca7195/opencv_python_headless-5.1.0.95.tar.gz", hash = "sha256:9002add14b121b9a0d64dcaff48e5cac69a7987efcf2847f7db075c2d3b9633b", size = 83423991, upload-time = "2026-11-17T18:19:14.93Z" }
 wheels = [
@@ -2316,10 +2318,10 @@ name = "pandas"
 version = "3.0.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "python-dateutil" },
-    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e2/17/d7b106e05bfa642e8694451e7d3d759c6a241c5386a5d962e4f66c047e06/pandas-3.0.6.tar.gz", hash = "sha256:66b07ef7315a31bfe1089cd3d71a7de781c9dca986762d0b4fe7c0ef17465d10", size = 4667686, upload-time = "2026-09-17T23:23:18.345Z" }
 wheels = [
@@ -2501,7 +2503,7 @@ wheels = [
 
 [[package]]
 name = "pre-commit"
-version = "4.6.2"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cfgv" },
@@ -2510,9 +2512,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/74/89/1f3e8e1fc3e97de0fa963495832f581f025f29471602a309e48808244292/pre_commit-4.6.2.tar.gz", hash = "sha256:8f5d7bfb021ecdbcd9d49d89847082dd24172ccde534390081a679ad046e2441", size = 198670, upload-time = "2026-08-10T22:07:18.421Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/c3/6965c2690ddce885ec75121572d065a5b94c5a5d8d3e657927ecda9fd715/pre_commit-4.7.0.tar.gz", hash = "sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86", size = 198120, upload-time = "2026-10-12T20:45:40.32Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/45/e2/bbb7129c9e7999a6b8ee9cca3b66486c25c423ab5a75f34071798b74ce94/pre_commit-4.6.2-py2.py3-none-any.whl", hash = "sha256:e2dde9a75d3bce11bd3831c26d134df00a2803c1d818be6a0383c3dcda25dc4e", size = 226202, upload-time = "2026-08-10T22:07:16.942Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl", hash = "sha256:2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877", size = 226261, upload-time = "2026-10-12T20:45:38.858Z" },
 ]
 
 [[package]]
@@ -2679,7 +2681,7 @@ name = "pytest"
 version = "9.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -2891,10 +2893,10 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "joblib" },
     { name = "narwhals" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "threadpoolctl" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d2/eb/eaf5e07fcc0da7149b0e084f24e54edd7441b9a89ce7e034032ae97fe3a0/scikit_learn-1.9.1.tar.gz", hash = "sha256:629cada3e33e2b9bf376cdc7614a47a4140b8aedc1d836579e359736fbd82977", size = 7786908, upload-time = "2026-09-10T18:34:04.679Z" }
@@ -2960,7 +2962,7 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/7a/97/5a3609c4f8d58b039179648e62dd220f89864f56f7357f5d4f45c29eb2cc/scipy-1.17.1.tar.gz", hash = "sha256:95d8e012d8cb8816c226aef832200b1d45109ed4464303e997c5b13122b297c0", size = 30573822, upload-time = "2026-02-23T00:26:24.851Z" }
 wheels = [
@@ -3034,46 +3036,46 @@ resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
-    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.14.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.13.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
+    "python_full_version == '3.12.*' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-secondsight-cpu' and extra != 'extra-11-secondsight-cuda'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/7e/74/66de6258867beb2ef08f35f9f2ac017a52cacd5081714d239ff1a442d458/scipy-1.18.1.tar.gz", hash = "sha256:52c4b7422442aba924d03ad4019852b08a92e64ea187b933135687bfe2747307", size = 30781235, upload-time = "2026-08-21T23:28:50.599Z" }
 wheels = [
@@ -3145,8 +3147,8 @@ version = "0.13.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pandas" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/86/59/a451d7420a77ab0b98f7affa3a1d78a313d2f7281a57afb1a34bae8ab412/seaborn-0.13.2.tar.gz", hash = "sha256:93e60a40988f4d65e9f4885df477e2fdaff6b73a9ded434c1ab356dd57eefff7", size = 1457696, upload-time = "2024-01-25T13:21:52.551Z" }
@@ -3158,15 +3160,15 @@ wheels = [
 name = "secondsight"
 source = { editable = "." }
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pillow" },
     { name = "pyyaml" },
     { name = "torch", version = "2.14.0", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "torch", version = "2.14.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "torch", version = "2.14.0", source = { registry = "https://pypi.org/simple" }, marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
     { name = "torch", version = "2.14.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "torchvision", version = "0.29.0", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "torchvision", version = "0.29.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "torchvision", version = "0.29.0", source = { registry = "https://pypi.org/simple" }, marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
     { name = "torchvision", version = "0.29.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "tqdm" },
 ]
@@ -3286,7 +3288,7 @@ version = "1.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/7b/2b/3850dc6bf7ef71b088962eba31dafc6cffd2f96e577ebb0bb316df96da3e/starlette-1.7.0.tar.gz", hash = "sha256:c79f74ea63cff761804fbbfb182f1e0b440c2d07b164d24700c5a1bab5d6ff5d", size = 2736246, upload-time = "2026-09-23T07:30:26.35Z" }
 wheels = [
@@ -3392,8 +3394,8 @@ dependencies = [
     { name = "filelock", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "fsspec", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "jinja2", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version >= '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version < '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "setuptools", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "sympy", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "typing-extensions", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
@@ -3432,19 +3434,19 @@ resolution-markers = [
 dependencies = [
     { name = "cuda-bindings", marker = "(python_full_version < '3.15' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "cuda-toolkit", extra = ["cublas", "cudart", "cufft", "cufile", "cupti", "curand", "cusolver", "cusparse", "nvjitlink", "nvrtc", "nvtx"], marker = "(sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "filelock", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "fsspec", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "jinja2", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "filelock", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
+    { name = "fsspec", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
+    { name = "jinja2", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
     { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "nvidia-cudnn-cu13", marker = "(sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "nvidia-cusparselt-cu13", marker = "(sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "nvidia-nccl-cu13", marker = "(sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "nvidia-nvshmem-cu13", marker = "(sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "setuptools", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "sympy", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "setuptools", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
+    { name = "sympy", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
     { name = "triton", marker = "(python_full_version < '3.15' and sys_platform == 'linux' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "typing-extensions", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "typing-extensions", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e6/2c/0c9757a1ea1fff8ccc4faff1d1c87e98a69542b5d4b606e50f7518f72e58/torch-2.14.0-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:ae530ddd3f3b94248b77f1fd3313c4f3405bd0d17283d505b81574816767133a", size = 127277244, upload-time = "2026-09-02T13:42:57.855Z" },
@@ -3494,8 +3496,8 @@ dependencies = [
     { name = "filelock", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "fsspec", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "jinja2", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version >= '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version < '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "setuptools", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "sympy", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "typing-extensions", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
@@ -3544,8 +3546,8 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform == 'darwin'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version >= '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version < '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "pillow", marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "torch", version = "2.14.0", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
@@ -3583,8 +3585,8 @@ resolution-markers = [
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "pillow", marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
-    { name = "torch", version = "2.14.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'extra-11-secondsight-cuda' or extra != 'extra-11-secondsight-cpu'" },
+    { name = "pillow", marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
+    { name = "torch", version = "2.14.0", source = { registry = "https://pypi.org/simple" }, marker = "extra != 'extra-11-secondsight-cpu' or extra == 'extra-11-secondsight-cuda'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ea/47/6b32740f7ae0ecf8772297f7e61e842b127b11de5c2c07efd9aeeaed0690/torchvision-0.29.0-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:bbe15455b59a6c9d822584fd3faaaac50ee972101d7bb7e2887da456e148a3ea", size = 1813735, upload-time = "2026-09-02T13:46:58.108Z" },
@@ -3631,8 +3633,8 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version >= '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
-    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (python_full_version < '3.12' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda') or (sys_platform == 'darwin' and extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "pillow", marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
     { name = "torch", version = "2.14.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform != 'darwin' and extra == 'extra-11-secondsight-cpu') or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
 ]
@@ -3665,7 +3667,7 @@ name = "tqdm"
 version = "4.70.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/68/5d/76f17d96e65e5f163a14e16be5e52e6b86aab549c9fd36a016e731256081/tqdm-4.70.2.tar.gz", hash = "sha256:ade66c02b42aad5b97ae4ac56d6a3811e1bba404be081ae325e95d510f39079c", size = 167685, upload-time = "2026-12-15T20:49:40.688Z" }
 wheels = [
@@ -3695,7 +3697,7 @@ version = "0.27.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-11-secondsight-cpu' and extra == 'extra-11-secondsight-cuda')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "rich" },
     { name = "shellingham" },
 ]
